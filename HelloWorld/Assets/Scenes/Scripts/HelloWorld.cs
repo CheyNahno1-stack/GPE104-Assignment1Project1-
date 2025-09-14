@@ -10,6 +10,8 @@ public class HelloWorld : MonoBehaviour // define a class which is HelloWorld, P
     void Start()
     {//start of void 
         Debug.Log("Hello World"); //Log is apart of Debug class and parenthesis send in the info which is hello world. 
+        Debug.Log("Hope this message reaches you in time");
+        Debug.Log("There is something on its way"); 
     }//end of void 
 
     //update is called once per frame 
